@@ -1,0 +1,61 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+  margin-bottom: 0;
+  border-radius: 0;
+}
+
+.navbar-brand {
+  font-weight: bold;
+  font-size: 1.4em;
+}
+
+/* Section styles */
+section {
+  position: relative;
+  border: 1px solid #000;
+  background-color: #f8f8f8;
+  margin: 10px 0;
+  padding: 40px 15px 15px;
+  height: 300px;
+}
+
+.section-title {
+  position: absolute;
+  top: 0;
+  right: 0;
+  background-color: #e0e0e0;
+  padding: 5px 20px;
+  border-left: 1px solid #000;
+  border-bottom: 1px solid #000;
+  font-weight: bold;
+}
+
+/* Specific colors */
+#chicken .section-title {
+  background-color: #ffdddd;
+}
+
+#beef .section-title {
+  background-color: #f5b7b1;
+}
+
+#sushi .section-title {
+  background-color: #f9e79f;
+}
+
+/* Page heading */
+h1 {
+  margin: 30px 0;
+  font-weight: bold;
+}
+
+/* Responsive fixes */
+@media (max-width: 767px) {
+  section {
+    height: auto;
+  }
+}
